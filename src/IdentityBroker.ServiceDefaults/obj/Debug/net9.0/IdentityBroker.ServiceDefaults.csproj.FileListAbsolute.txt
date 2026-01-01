@@ -1,0 +1,12 @@
+C:\source\repos\amccool\OpenIddict-playground\src\IdentityBroker.ServiceDefaults\bin\Debug\net9.0\IdentityBroker.ServiceDefaults.deps.json
+C:\source\repos\amccool\OpenIddict-playground\src\IdentityBroker.ServiceDefaults\bin\Debug\net9.0\IdentityBroker.ServiceDefaults.dll
+C:\source\repos\amccool\OpenIddict-playground\src\IdentityBroker.ServiceDefaults\bin\Debug\net9.0\IdentityBroker.ServiceDefaults.pdb
+C:\source\repos\amccool\OpenIddict-playground\src\IdentityBroker.ServiceDefaults\obj\Debug\net9.0\IdentityBroker.ServiceDefaults.csproj.AssemblyReference.cache
+C:\source\repos\amccool\OpenIddict-playground\src\IdentityBroker.ServiceDefaults\obj\Debug\net9.0\IdentityBroker.ServiceDefaults.GeneratedMSBuildEditorConfig.editorconfig
+C:\source\repos\amccool\OpenIddict-playground\src\IdentityBroker.ServiceDefaults\obj\Debug\net9.0\IdentityBroker.ServiceDefaults.AssemblyInfoInputs.cache
+C:\source\repos\amccool\OpenIddict-playground\src\IdentityBroker.ServiceDefaults\obj\Debug\net9.0\IdentityBroker.ServiceDefaults.AssemblyInfo.cs
+C:\source\repos\amccool\OpenIddict-playground\src\IdentityBroker.ServiceDefaults\obj\Debug\net9.0\IdentityBroker.ServiceDefaults.csproj.CoreCompileInputs.cache
+C:\source\repos\amccool\OpenIddict-playground\src\IdentityBroker.ServiceDefaults\obj\Debug\net9.0\IdentityBroker.ServiceDefaults.dll
+C:\source\repos\amccool\OpenIddict-playground\src\IdentityBroker.ServiceDefaults\obj\Debug\net9.0\refint\IdentityBroker.ServiceDefaults.dll
+C:\source\repos\amccool\OpenIddict-playground\src\IdentityBroker.ServiceDefaults\obj\Debug\net9.0\IdentityBroker.ServiceDefaults.pdb
+C:\source\repos\amccool\OpenIddict-playground\src\IdentityBroker.ServiceDefaults\obj\Debug\net9.0\ref\IdentityBroker.ServiceDefaults.dll
